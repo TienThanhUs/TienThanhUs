@@ -1,13 +1,13 @@
 {
  "username": "23F9oGHWpJ",
- "fetched_at": "2026-12-03T07:32:39+00:00",
+ "fetched_at": "2026-12-04T07:58:30+00:00",
  "total": 479,
  "total_active_days": 114,
  "best_day": {
   "date": "2026-06-14",
   "count": 21
  },
- "current_streak": 1,
+ "current_streak": 0,
  "longest_streak": 38,
  "problems": {
   "all": {
@@ -47,11 +47,6 @@
   "2026-12": 1
  },
  "days": [
-  {
-   "date": "2025-12-03",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-12-04",
    "count": 0,
@@ -1874,6 +1869,11 @@
   },
   {
    "date": "2026-12-03",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2026-12-04",
    "count": 0,
    "level": 0
   }
