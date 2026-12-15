@@ -9,7 +9,7 @@
 <circle class="seg" cx="96" cy="117" r="54" fill="none" stroke="#ffc01e" stroke-width="10" stroke-linecap="round" stroke-dasharray="158.5 339.3" stroke-dashoffset="-116.4" transform="rotate(-90 96 117)" style="animation-delay:0.30s"/>
 <circle class="seg" cx="96" cy="117" r="54" fill="none" stroke="#ff375f" stroke-width="10" stroke-linecap="round" stroke-dasharray="13.6 339.3" stroke-dashoffset="-285.0" transform="rotate(-90 96 117)" style="animation-delay:0.45s"/>
 <text x="96" y="113" text-anchor="middle" fill="#f0f6fc" font-size="26" font-weight="700">123</text>
-<text x="96" y="132" text-anchor="middle" fill="#8b949e" font-size="11">/ 4,142</text>
+<text x="96" y="132" text-anchor="middle" fill="#8b949e" font-size="11">/ 4,143</text>
 <text x="96" y="148" text-anchor="middle" fill="#39d353" font-size="10" font-weight="600">✓ SOLVED</text>
 <g class="fade" style="animation-delay:0.20s">
 <text x="190" y="68" fill="#00b8a3" font-size="13" font-weight="600">Easy</text>
@@ -25,7 +25,7 @@
 </g>
 <g class="fade" style="animation-delay:0.44s">
 <text x="190" y="156" fill="#ff375f" font-size="13" font-weight="600">Hard</text>
-<text x="495" y="156" text-anchor="end" fill="#f0f6fc" font-size="13" font-weight="600">6 <tspan fill="#8b949e" font-weight="400" font-size="12">/ 1,000</tspan><tspan fill="#8b949e" font-weight="400" font-size="11"> (5%)</tspan></text>
+<text x="495" y="156" text-anchor="end" fill="#f0f6fc" font-size="13" font-weight="600">6 <tspan fill="#8b949e" font-weight="400" font-size="12">/ 1,001</tspan><tspan fill="#8b949e" font-weight="400" font-size="11"> (5%)</tspan></text>
 <rect x="190" y="164" width="305" height="8" rx="4" fill="#3d1721"/>
 <rect x="190" y="164" width="14.9" height="8" rx="4" fill="#ff375f"/>
 </g>
@@ -73,7 +73,6 @@
 <text x="10" y="257" fill="#8b949e">Mon</text>
 <text x="10" y="289" fill="#8b949e">Wed</text>
 <text x="10" y="321" fill="#8b949e">Fri</text>
-<rect class="c" style="animation-delay:0.000s" x="46" y="230" width="13" height="13" rx="3" fill="#161b22"/>
 <rect class="c" style="animation-delay:0.011s" x="46" y="246" width="13" height="13" rx="3" fill="#161b22"/>
 <rect class="c" style="animation-delay:0.022s" x="46" y="262" width="13" height="13" rx="3" fill="#161b22"/>
 <rect class="c" style="animation-delay:0.033s" x="46" y="278" width="13" height="13" rx="3" fill="#161b22"/>
@@ -439,6 +438,7 @@
 <rect class="c" style="animation-delay:0.627s" x="862" y="326" width="13" height="13" rx="3" fill="#161b22"/>
 <rect class="c" style="animation-delay:0.572s" x="878" y="230" width="13" height="13" rx="3" fill="#161b22"/>
 <rect class="c" style="animation-delay:0.583s" x="878" y="246" width="13" height="13" rx="3" fill="#161b22"/>
+<rect class="c" style="animation-delay:0.594s" x="878" y="262" width="13" height="13" rx="3" fill="#161b22"/>
 <text x="46" y="372" fill="#c9d1d9">479 submissions in the last year · 123 solved (47 Easy · 70 Medium · 6 Hard)</text>
 <text x="696" y="372" fill="#8b949e">Less</text>
 <rect x="736" y="361" width="13" height="13" rx="3" fill="#161b22"/>
